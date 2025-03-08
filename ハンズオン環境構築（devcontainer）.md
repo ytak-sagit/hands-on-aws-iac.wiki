@@ -27,7 +27,14 @@
       "source=node_modules,target=${containerWorkspaceFolder}/node_modules"
     ],
     "postCreateCommand": "sudo chown node node_modules", // `node` ユーザに所有権限を付与
-    "remoteUser": "node"
+    "remoteUser": "node",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "mhutchie.git-graph" // Git Graph
+            ]
+        }
+    }
 }
 ```
 
